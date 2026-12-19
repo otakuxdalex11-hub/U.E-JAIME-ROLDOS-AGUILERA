@@ -135,7 +135,22 @@ footer a{text-decoration:underline}
 .authority-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:25px;margin-top:30px}
 .authority-card{background:#fff;border:1px solid #eee;border-top:5px solid var(--vino);border-radius:14px;padding:27px 23px;box-shadow:0 5px 18px #0000000d;transition:transform .3s,box-shadow .3s}
 .authority-card:hover{transform:translateY(-6px);box-shadow:0 10px 25px #0002}
-.person-placeholder{width:100px;height:100px;border-radius:50%;margin:0 auto 15px;background:#f3e8e8;display:grid;place-items:center;color:var(--vino);font-size:2.5rem;border:3px solid var(--dorado)}
+.person-placeholder{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    margin:0 auto 15px;
+    overflow:hidden;
+    border:3px solid var(--dorado);
+    background:#f3e8e8;
+}
+
+.person-placeholder img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
 .authority-role{display:block;text-align:center;color:#a17a32;font-size:.78rem;font-weight:bold;text-transform:uppercase;letter-spacing:.7px;margin-bottom:8px}
 .authority-card h3{text-align:center;color:var(--vino);font-size:1.4rem;margin:8px 0}
 .authority-card h4{text-align:center;color:#444;font-size:1rem;margin:10px 0 18px}
@@ -395,7 +410,9 @@ Santo Domingo de los Tsáchilas – Ecuador | Educación, valores y excelencia
 
             <!-- RECTORADO -->
             <article class="authority-card">
-                <div class="person-placeholder">♙</div>
+                 <div class="person-placeholder">
+              <img src="../imagenes_pagina_web/rector.png" alt="Rector de la institución">
+                </div>
                 <span class="authority-role">Máxima autoridad institucional</span>
                 <h3>Rectorado</h3>
 
@@ -418,7 +435,9 @@ Santo Domingo de los Tsáchilas – Ecuador | Educación, valores y excelencia
 
             <!-- VICERRECTORADO -->
             <article class="authority-card">
-                <div class="person-placeholder">♙</div>
+             <div class="person-placeholder">
+               <img src="../imagenes_pagina_web/vicerrector.png" alt="Vicerrector de la institución">
+             </div>
                 <span class="authority-role">Gestión académica</span>
                 <h3>Vicerrectorado</h3>
 
@@ -441,7 +460,9 @@ Santo Domingo de los Tsáchilas – Ecuador | Educación, valores y excelencia
 
             <!-- INSPECCIÓN -->
             <article class="authority-card">
-                <div class="person-placeholder">♙</div>
+           <div class="person-placeholder">
+               <img src="D../imagenes_pagina_web/inspeccion.png" alt="Inspector de la institución">
+            </div>
                 <span class="authority-role">Convivencia institucional</span>
                 <h3>Inspección</h3>
 
